@@ -1,0 +1,17 @@
+# Dependencies and build outputs
+**/node_modules/
+frontend/dist/
+backend/bin/
+backend/obj/
+
+# Local SQLite data and logs
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+backend/logs/
+
+# Local and deployment secrets
+.env
+.env.*
+!.env.example
+appsettings.Production.json

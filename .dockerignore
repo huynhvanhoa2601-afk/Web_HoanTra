@@ -1,0 +1,7 @@
+.git
+.gitignore
+frontend
+backend/bin
+backend/obj
+backend/*.db
+backend/logs
